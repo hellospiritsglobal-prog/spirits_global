@@ -1371,21 +1371,7 @@
   <!-- ========================================================================= -->
   <!-- FLOATING "SYNC YOUR 10 PHOTOS & EMBED" STUDIO BAR (BOTTOM-LEFT) -->
   <!-- ========================================================================= -->
-  <div class="fixed bottom-5 left-5 z-40 flex flex-wrap items-center gap-2 p-2 rounded-2xl glass-luxury border border-gold-500/40 shadow-[0_10px_35px_rgba(0,0,0,0.85)]">
-    <button onclick="openPhotoSyncStudio()" class="px-3.5 py-2 rounded-xl bg-gradient-to-r from-gold-600 via-gold-500 to-gold-600 text-obsidian-950 font-semibold text-[11px] uppercase tracking-wider flex items-center gap-2 hover:brightness-110 transition-all shadow-md">
-      <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
-      </svg>
-      <span>Load My 10 Photos</span>
-    </button>
-    <button onclick="exportEmbeddedHTML()" class="px-3 py-2 rounded-xl bg-obsidian-900/90 border border-gold-500/30 text-gold-300 hover:text-gold-400 hover:border-gold-400 text-[11px] uppercase tracking-wider flex items-center gap-1.5 transition-all" title="Download single HTML file with all 10 photos permanently baked in as Base64">
-      <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
-      </svg>
-      <span class="hidden sm:inline">Download Embedded HTML</span>
-    </button>
-  </div>
-
+ 
   <!-- Hidden File Inputs for Bulk (10 Photos) & Single Photo Swapping -->
   <input type="file" id="bulkPhotoInput" multiple accept="image/*" class="hidden" onchange="handleBulkFilesSelected(this.files)">
   <input type="file" id="singlePhotoInput" accept="image/*" class="hidden" onchange="handleSingleFileSelected(this.files)">
